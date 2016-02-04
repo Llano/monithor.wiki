@@ -11,7 +11,7 @@ The project consist of the parts:
 Handles all communication between the Arma 3 gameserver and the website.
 
 ### MonithorClient
-Send and retrieves commands from the website
+DLL that the game calls to send and retrieve commands from a admin using the website
 
 ### MonithorWeb
 A website that server admins uses to administrate their Arma 3 servers
